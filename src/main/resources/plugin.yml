@@ -1,0 +1,11 @@
+name: EntityX
+version: 1.0.0
+main: com.yuuki.plugin.EntityX
+api-version: 1.21
+description: An optimization plugin used to clean up entities in Minecraft.
+authors:
+  - Yuuki
+#commands:
+#  test:
+#    description: A test command for EntityX.
+#    usage: /test

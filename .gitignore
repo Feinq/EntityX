@@ -1,0 +1,10 @@
+### Gradle / Java build
+/build/
+/.gradle/
+
+### IDEs
+.idea/
+.vscode/
+
+### Other
+/.cache/
